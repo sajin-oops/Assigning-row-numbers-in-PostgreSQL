@@ -47,3 +47,7 @@ id,name,department,salary,hire_date,ROW_NUMBER() OVER(PARTITION BY id ORDER BY i
 
 --Assigning row numbers
 SELECT id,name,department, ROW_NUMBER() OVER(ORDER BY id) AS Number_Of_Rows FROM employ;
+
+SELECT ROW_NUMBER() OVER(ORDER BY id DESC) AS Number_Of_Rows,id,name,department FROM employ;
+
+SELECT * FROM employ;
